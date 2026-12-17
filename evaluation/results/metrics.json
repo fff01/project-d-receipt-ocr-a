@@ -1,0 +1,102 @@
+{
+  "total_receipts": 20,
+  "ocr_success_count": 20,
+  "merchant": {
+    "correct": 18,
+    "judged": 20,
+    "accuracy": 0.9,
+    "fuzzy_correct_0_80": 19
+  },
+  "date": {
+    "correct": 20,
+    "judged": 20,
+    "accuracy": 1.0,
+    "missing_ground_truth": 0
+  },
+  "amount": {
+    "correct": 20,
+    "judged": 20,
+    "accuracy": 1.0
+  },
+  "whole_receipt": {
+    "correct": 18,
+    "judged": 20,
+    "accuracy": 0.9
+  },
+  "optional_fields": {
+    "currency_accuracy": 0.95,
+    "category_accuracy": 0.95
+  },
+  "average_ocr_confidence": 0.9807,
+  "average_ocr_seconds": 4.8804,
+  "grouped": {
+    "language": {
+      "English": {
+        "count": 5,
+        "amount_correct": 5,
+        "date_correct": 5,
+        "merchant_correct": 4,
+        "whole_correct": 4
+      },
+      "中文": {
+        "count": 6,
+        "amount_correct": 6,
+        "date_correct": 6,
+        "merchant_correct": 6,
+        "whole_correct": 6
+      },
+      "中英混合": {
+        "count": 9,
+        "amount_correct": 9,
+        "date_correct": 9,
+        "merchant_correct": 8,
+        "whole_correct": 8
+      }
+    },
+    "doc_type": {
+      "交通票据": {
+        "count": 1,
+        "amount_correct": 1,
+        "date_correct": 1,
+        "merchant_correct": 1,
+        "whole_correct": 1
+      },
+      "住宿票据": {
+        "count": 1,
+        "amount_correct": 1,
+        "date_correct": 1,
+        "merchant_correct": 1,
+        "whole_correct": 1
+      },
+      "其他": {
+        "count": 4,
+        "amount_correct": 4,
+        "date_correct": 4,
+        "merchant_correct": 3,
+        "whole_correct": 3
+      },
+      "发票": {
+        "count": 1,
+        "amount_correct": 1,
+        "date_correct": 1,
+        "merchant_correct": 1,
+        "whole_correct": 1
+      },
+      "超市小票": {
+        "count": 3,
+        "amount_correct": 3,
+        "date_correct": 3,
+        "merchant_correct": 3,
+        "whole_correct": 3
+      },
+      "餐饮小票": {
+        "count": 10,
+        "amount_correct": 10,
+        "date_correct": 10,
+        "merchant_correct": 9,
+        "whole_correct": 9
+      }
+    }
+  },
+  "error_count": 2
+}

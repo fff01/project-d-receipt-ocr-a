@@ -1,0 +1,21 @@
+﻿receipt_id,filename,source_relpath,language,language_group,doc_type,merchant,date,amount,currency,category,quality,readability,notes,labeler,checker,annotation_status,audit_note,original_date,original_amount,original_merchant
+001,20181024_007.pdf,cn/cafe/20181024_007.pdf,中英混合,Mixed,餐饮小票,Costa 北京雍和宫店,2018-10-11,110.00,CNY,餐饮,清晰扫描,可读,,,,,,,,
+002,20181024_011.pdf,cn/cafe/20181024_011.pdf,中文,Chinese,餐饮小票,咖啡陪你烟袋斜街店,2018-10-12,71.00,CNY,餐饮,清晰扫描,可读,,,,,,,,
+003,20181024_016.pdf,cn/cafe/20181024_016.pdf,中英混合,Mixed,餐饮小票,maancoffee悠唐店,2018-10-19,58.00,CNY,餐饮,清晰扫描,可读,,,,,,,,
+004,20181024_003.pdf,cn/public transport/20181024_003.pdf,中文,Chinese,交通票据,一卡通公司,2018-10-08,20.00,CNY,交通,清晰扫描,可读,,,,,,,,
+005,20181024_005.pdf,cn/restaurant/20181024_005.pdf,中英混合,Mixed,餐饮小票,北京北新桥店,2018-10-13,382.00,CNY,餐饮,清晰扫描,可读,,,,,date: 2018-10-18 -> 2018-10-13（原标注日期与票面不符）,2018-10-18,,
+006,20181024_015.pdf,cn/restaurant/20181024_015.pdf,中英混合,Mixed,餐饮小票,bluefrog,2018-10-14,356.00,CNY,餐饮,清晰扫描,可读,,,,,,,,
+007,20181024_017.pdf,cn/restaurant/20181024_017.pdf,中文,Chinese,餐饮小票,唐炖小馆朝外店,2018-10-06,116.00,CNY,餐饮,清晰扫描,可读,,,,,,,,
+008,20181024_009.pdf,cn/retail/20181024_009.pdf,中英混合,Mixed,其他,Old Navy北京悠唐购物中心店,2018-10-17,453.00,CNY,购物,清晰扫描,可读,,,,,,,,
+009,20181024_013.pdf,cn/retail/20181024_013.pdf,中英混合,Mixed,其他,H&M,2018-10-11,129.00,CNY,购物,清晰扫描,可读,,,,,,,,
+010,20181024_015.pdf,cn/tourist attraction/20181024_015.pdf,中英混合,Mixed,其他,朝阳公园,2018-10-14,10.00,CNY,娱乐,清晰扫描,可读,,,,,,,,
+011,【如祺出行-6.85元-1个行程】高德打车电子发.pdf,our/【如祺出行-6.85元-1个行程】高德打车电子发.pdf,中文,Chinese,发票,广州祺宸科技有限公司,2026-12-10,6.85,CNY,交通,清晰扫描,可读,,,,,date: 空 -> 2026-12-10（原表未填写日期）；amount: 6.65 -> 6.85（原值6.65为不含税金额）,,6.65,
+012,a71bf4d7492d71b7c95a8cf1e1f2396c.jpg,our/a71bf4d7492d71b7c95a8cf1e1f2396c.jpg,中英混合,Mixed,超市小票,余杭塘路二店,2026-10-16,13.08,CNY,购物,清晰扫描,可读,,,,,merchant: 余杭塘店二店 -> 余杭塘路二店（商户名有错字）,,,余杭塘店二店
+013,c449fdb4529a537419633329ef0b1bbf.jpg,our/c449fdb4529a537419633329ef0b1bbf.jpg,中文,Chinese,超市小票,家庭健康生活馆,2026-12-08,2.19,CNY,购物,清晰扫描,可读,,,,,,,,
+014,ozo-5056563.pdf,hk/hotel/ozo-5056563.pdf,中英混合,Mixed,住宿票据,OZO Wesley HONG KONG,2019-07-13,8563.50,HKD,住宿,清晰扫描,可读,,,,,,,,
+015,20190720_008.pdf,hk/restaurant/20190720_008.pdf,中文,Chinese,餐饮小票,八方云集,2019-07-10,39.00,HKD,餐饮,清晰扫描,可读,,,,,,,,
+016,cheesecakefactory_20240528_003.pdf,us/cheesecakefactory_20240528_003.pdf,English,English,餐饮小票,THE CHEESECAKE FACTORY,2024-05-20,58.93,USD,餐饮,清晰扫描,可读,,,,,merchant: THE CHEESCAKE FACTORY -> THE CHEESECAKE FACTORY（英文商户名漏字母）,,,THE CHEESCAKE FACTORY
+017,luckylouie_20240529_001.pdf,us/luckylouie_20240529_001.pdf,English,English,餐饮小票,Lucky Louie Fish Shack,2024-05-25,29.28,USD,餐饮,清晰扫描,可读,,,,,,,,
+018,spaceneedle_20240528_005.pdf,us/spaceneedle_20240528_005.pdf,English,English,其他,SPACE NEEDLE,2024-05-24,39.38,USD,娱乐,清晰扫描,可读,,,,,merchant: SPACE NFFDIE -> SPACE NEEDLE（英文商户名识别错误）；amount: 39.28 -> 39.38（原金额少0.10）,,39.28,SPACE NFFDIE
+019,wholefood_20240528_003.pdf,us/wholefood_20240528_003.pdf,English,English,超市小票,WHOLE FOODS MARKET,2024-05-18,14.52,USD,购物,清晰扫描,可读,,,,,,,,
+020,giordanos_20221016_015.pdf,us/giordanos_20221016_015.pdf,English,English,餐饮小票,GIORDANO'S,2022-09-29,59.21,USD,餐饮,清晰扫描,可读,,,,,amount: 55.21 -> 59.21（原金额与票面不符）,,55.21,

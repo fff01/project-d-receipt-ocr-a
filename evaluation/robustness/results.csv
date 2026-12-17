@@ -1,0 +1,7 @@
+﻿receipt_id,degradation,selected_variant,ocr_average_score,merchant_correct,date_correct,amount_correct,pred_merchant,pred_date,pred_amount
+001,blur,original_degraded,0.9895,True,True,True,Costa 北京雍和宫店,2018-10-11,110.00
+001,skew,original_degraded,0.9841,True,True,False,Costa 北京雍和宫店,2018-10-11,200.00
+001,low_resolution,enhanced_gray,0.9833,True,True,True,Costa 北京雍和宫店,2018-10-11,110.00
+016,blur,original_degraded,0.9766,True,True,True,THE CHEESECAKE FACTORY,2024-05-20,58.93
+016,skew,original_degraded,0.9747,True,True,True,THE CHEESECAKE FACTORY,2024-05-20,58.93
+016,low_resolution,enhanced_gray,0.9734,True,True,True,THE CHEESECAKE FACTORY,2024-05-20,58.93

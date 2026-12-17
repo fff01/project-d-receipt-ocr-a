@@ -1,0 +1,9 @@
+﻿id,field,expected,predicted,confidence,evidence,language,doc_type
+003,merchant,maancoffee悠唐店,maancoffee悠店店,0.9500,第 1 行原文“maancoffee + 悠店店”,中英混合,餐饮小票
+005,date,2018-10-18,2018-10-13,0.3301,第 29 行“打印时间:2018-10-13 20:44:43”匹配“2018-10-13 ”,中英混合,餐饮小票
+011,amount,6.65,6.85,0.9800,第 36 行“(小写)¥6.85”候选数字“6.85”,中文,发票
+012,merchant,余杭塘店二店,余杭塘路二店,0.5576,第 3 行原文“余杭塘路二店”,中英混合,超市小票
+016,merchant,THE CHEESCAKE FACTORY,THE CHEESECAKE FACTORY,0.6596,第 1 行原文“THE CHEESECAKE FACTORY”,English,餐饮小票
+018,merchant,SPACE NFFDIE,ipace Needle General Admission,0.4487,第 5 行原文“ipace Needle General Admission”,English,其他
+018,amount,39.28,39.38,0.9800,第 14 行“39.38”候选数字“39.38”,English,其他
+020,amount,55.21,59.21,0.9800,第 21 行“$59.21”候选数字“59.21”,English,餐饮小票

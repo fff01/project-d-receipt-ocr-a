@@ -1,0 +1,74 @@
+[
+  {
+    "receipt_id": "001",
+    "degradation": "blur",
+    "selected_variant": "original_degraded",
+    "ocr_average_score": 0.9895,
+    "merchant_correct": true,
+    "date_correct": true,
+    "amount_correct": true,
+    "pred_merchant": "Costa 北京雍和宫店",
+    "pred_date": "2018-10-11",
+    "pred_amount": "110.00"
+  },
+  {
+    "receipt_id": "001",
+    "degradation": "skew",
+    "selected_variant": "original_degraded",
+    "ocr_average_score": 0.9841,
+    "merchant_correct": true,
+    "date_correct": true,
+    "amount_correct": false,
+    "pred_merchant": "Costa 北京雍和宫店",
+    "pred_date": "2018-10-11",
+    "pred_amount": "200.00"
+  },
+  {
+    "receipt_id": "001",
+    "degradation": "low_resolution",
+    "selected_variant": "enhanced_gray",
+    "ocr_average_score": 0.9833,
+    "merchant_correct": true,
+    "date_correct": true,
+    "amount_correct": true,
+    "pred_merchant": "Costa 北京雍和宫店",
+    "pred_date": "2018-10-11",
+    "pred_amount": "110.00"
+  },
+  {
+    "receipt_id": "016",
+    "degradation": "blur",
+    "selected_variant": "original_degraded",
+    "ocr_average_score": 0.9766,
+    "merchant_correct": true,
+    "date_correct": true,
+    "amount_correct": true,
+    "pred_merchant": "THE CHEESECAKE FACTORY",
+    "pred_date": "2024-05-20",
+    "pred_amount": "58.93"
+  },
+  {
+    "receipt_id": "016",
+    "degradation": "skew",
+    "selected_variant": "original_degraded",
+    "ocr_average_score": 0.9747,
+    "merchant_correct": true,
+    "date_correct": true,
+    "amount_correct": true,
+    "pred_merchant": "THE CHEESECAKE FACTORY",
+    "pred_date": "2024-05-20",
+    "pred_amount": "58.93"
+  },
+  {
+    "receipt_id": "016",
+    "degradation": "low_resolution",
+    "selected_variant": "enhanced_gray",
+    "ocr_average_score": 0.9734,
+    "merchant_correct": true,
+    "date_correct": true,
+    "amount_correct": true,
+    "pred_merchant": "THE CHEESECAKE FACTORY",
+    "pred_date": "2024-05-20",
+    "pred_amount": "58.93"
+  }
+]

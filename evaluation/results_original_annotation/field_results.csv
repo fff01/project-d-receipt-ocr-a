@@ -1,0 +1,21 @@
+﻿receipt_id,filename,language,doc_type,gt_merchant,pred_merchant,merchant_correct,merchant_similarity,merchant_fuzzy_correct,gt_date,pred_date,date_correct,gt_amount,pred_amount,amount_correct,whole_correct,gt_currency,pred_currency,currency_correct,gt_category,pred_category,category_correct,avg_ocr_confidence,ocr_seconds,selected_variant
+001,20181024_007.pdf,中英混合,餐饮小票,Costa 北京雍和宫店,Costa 北京雍和宫店,true,1.0000,true,2018-10-11,2018-10-11,true,110.00,110.00,true,true,CNY,CNY,true,餐饮,餐饮,true,0.9865,5.6074,original
+002,20181024_011.pdf,中文,餐饮小票,咖啡陪你烟袋斜街店,咖啡陪你烟袋斜街店,true,1.0000,true,2018-10-12,2018-10-12,true,71.00,71.00,true,true,CNY,CNY,true,餐饮,餐饮,true,0.9489,2.8268,original
+003,20181024_016.pdf,中英混合,餐饮小票,maancoffee悠唐店,maancoffee悠店店,false,0.9231,true,2018-10-19,2018-10-19,true,58.00,58.00,true,false,CNY,CNY,true,餐饮,餐饮,true,0.8951,2.9050,original
+004,20181024_003.pdf,中文,交通票据,一卡通公司,一卡通公司,true,1.0000,true,2018-10-08,2018-10-08,true,20.00,20.00,true,true,CNY,CNY,true,交通,交通,true,0.9900,2.6757,original
+005,20181024_005.pdf,中英混合,餐饮小票,北京北新桥店,北京北新桥店,true,1.0000,true,2018-10-18,2018-10-13,false,382.00,382.00,true,false,CNY,CNY,true,餐饮,餐饮,true,0.9820,3.2901,original
+006,20181024_015.pdf,中英混合,餐饮小票,bluefrog,blue frog,true,1.0000,true,2018-10-14,2018-10-14,true,356.00,356.00,true,true,CNY,CNY,true,餐饮,餐饮,true,0.9843,3.0407,original
+007,20181024_017.pdf,中文,餐饮小票,唐炖小馆朝外店,唐炖小馆朝外店,true,1.0000,true,2018-10-06,2018-10-06,true,116.00,116.00,true,true,CNY,CNY,true,餐饮,餐饮,true,0.9955,3.4972,original
+008,20181024_009.pdf,中英混合,其他,Old Navy北京悠唐购物中心店,Old Navy北京悠唐购物中心店,true,1.0000,true,2018-10-17,2018-10-17,true,453.00,453.00,true,true,CNY,CNY,true,购物,购物,true,0.9863,10.3336,original
+009,20181024_013.pdf,中英混合,其他,H&M,H&M,true,1.0000,true,2018-10-11,2018-10-11,true,129.00,129.00,true,true,CNY,CNY,true,购物,购物,true,0.9928,4.8405,original
+010,20181024_015.pdf,中英混合,其他,朝阳公园,朝阳公园,true,1.0000,true,2018-10-14,2018-10-14,true,10.00,10.00,true,true,CNY,CNY,true,娱乐,娱乐,true,0.9852,3.6722,original
+011,【如祺出行-6.85元-1个行程】高德打车电子发.pdf,中文,发票,广州祺宸科技有限公司,广州祺宸科技有限公司,true,1.0000,true,,2026-12-10,,6.65,6.85,false,,CNY,CNY,true,交通,交通,true,0.9942,6.8788,original
+012,a71bf4d7492d71b7c95a8cf1e1f2396c.jpg,中英混合,超市小票,余杭塘店二店,余杭塘路二店,false,0.8333,true,2026-10-16,2026-10-16,true,13.08,13.08,true,false,CNY,CNY,true,购物,购物,true,0.9975,4.6905,original
+013,c449fdb4529a537419633329ef0b1bbf.jpg,中文,超市小票,家庭健康生活馆,家庭健康生活馆,true,1.0000,true,2026-12-08,2026-12-08,true,2.19,2.19,true,true,CNY,CNY,true,购物,购物,true,0.9882,5.5958,original
+014,ozo-5056563.pdf,中英混合,住宿票据,OZO Wesley HONG KONG,OZO Wesley Hong Kong,true,1.0000,true,2019-07-13,2019-07-13,true,8563.50,8563.50,true,true,HKD,HKD,true,住宿,住宿,true,0.9892,10.2203,original
+015,20190720_008.pdf,中文,餐饮小票,八方云集,八方雲集,true,1.0000,true,2019-07-10,2019-07-10,true,39.00,39.00,true,true,HKD,HKD,true,餐饮,餐饮,true,0.9838,2.5752,original
+016,cheesecakefactory_20240528_003.pdf,English,餐饮小票,THE CHEESCAKE FACTORY,THE CHEESECAKE FACTORY,false,0.9744,true,2024-05-20,2024-05-20,true,58.93,58.93,true,false,USD,USD,true,餐饮,餐饮,true,0.9811,5.3614,original
+017,luckylouie_20240529_001.pdf,English,餐饮小票,Lucky Louie Fish Shack,Lucky Louie Fish Shack,true,1.0000,true,2024-05-25,2024-05-25,true,29.28,29.28,true,true,USD,USD,true,餐饮,餐饮,true,0.9824,6.9572,original
+018,spaceneedle_20240528_005.pdf,English,其他,SPACE NFFDIE,ipace Needle General Admission,false,0.3684,false,2024-05-24,2024-05-24,true,39.28,39.38,false,false,USD,,false,娱乐,娱乐,true,0.9794,2.4424,original
+019,wholefood_20240528_003.pdf,English,超市小票,WHOLE FOODS MARKET,WHOLE FOODS MARKET,true,1.0000,true,2024-05-18,2024-05-18,true,14.52,14.52,true,true,USD,USD,true,购物,购物,true,0.9896,5.7001,original
+020,giordanos_20221016_015.pdf,English,餐饮小票,GIORDANO'S,GIORDANO'S,true,1.0000,true,2022-09-29,2022-09-29,true,55.21,59.21,false,false,USD,USD,true,餐饮,其他,false,0.9827,4.4974,original

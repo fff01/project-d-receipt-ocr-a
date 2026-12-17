@@ -1,0 +1,3 @@
+﻿id,field,expected,predicted,confidence,evidence,language,doc_type
+003,merchant,maancoffee悠唐店,maancoffee悠店店,0.9500,第 1 行原文“maancoffee + 悠店店”,中英混合,餐饮小票
+018,merchant,SPACE NEEDLE,ipace Needle General Admission,0.4487,第 5 行原文“ipace Needle General Admission”,English,其他

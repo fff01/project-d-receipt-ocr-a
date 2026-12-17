@@ -1,0 +1,10 @@
+receipt_id,field,corrected_value,reason,source_evidence,review_status
+005,date,2018-10-13,原标注日期与票面不符,票面底部仅显示打印时间2018-10-13 20:44:43,A已核对票图
+011,date,2026-12-10,原表未填写日期,电子发票右上角开票日期2026年12月10日,A已核对票图
+011,amount,6.85,原值6.65为不含税金额,价税合计小写¥6.85,A已核对票图
+012,merchant,余杭塘路二店,商户名有错字,账单顶部与明细均显示余杭塘路二店,A已核对票图
+016,merchant,THE CHEESECAKE FACTORY,英文商户名漏字母,票头文字为THE CHEESECAKE FACTORY,A已核对票图
+018,merchant,SPACE NEEDLE,英文商户名识别错误,票头文字为SPACE NEEDLE,A已核对票图
+018,amount,39.38,原金额少0.10,票面Subtotal 37.50加Total Tax 1.88等于Total 39.38,A已核对票图
+020,amount,59.21,原金额与票面不符,票面Amount为$59.21且未填写小费,A已核对票图
+

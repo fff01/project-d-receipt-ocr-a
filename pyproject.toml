@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "receipt-ocr-a"
+version = "1.0.0"
+description = "Project D role A: RapidOCR receipt recognition and key-field extraction"
+requires-python = ">=3.10"
+dependencies = [
+  "rapidocr==3.10.1",
+  "onnxruntime==1.32.0",
+  "opencv-python-headless==5.1.0.95",
+  "pyclipper==1.4.0",
+  "shapely==2.2.0",
+  "PyYAML==6.0.5",
+  "six==1.17.0",
+  "tqdm==4.70.2",
+  "omegaconf==2.4.0",
+  "colorlog==6.12.0",
+  "antlr4-python3-runtime==4.13.2",
+  "numpy>=2.0",
+  "Pillow>=11.0",
+  "PyMuPDF>=1.27",
+  "openpyxl>=3.1",
+  "requests>=2.31",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

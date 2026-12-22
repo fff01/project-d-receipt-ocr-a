@@ -335,3 +335,30 @@ PDF 混淆。
 
 AI 辅助使用及人工验收范围记录在 [docs/AI_USE_LOG.md](docs/AI_USE_LOG.md)。
 
+---
+
+## 9. 后端与界面（成员 B / C 贡献）
+
+本仓库同时包含 B 的后端与 C 的界面初版；A 的识别模块 `src/receipt_ocr` 与评估产物保持原样，
+未做任何修改。接口清单见 [docs/API.md](docs/API.md)，测试与联调记录见
+[docs/测试记录.md](docs/测试记录.md)。
+
+```
+api.py / worker.py / backend/     后端：接口、任务队列、SQLite、多用户隔离
+ui.py / ui_api.py                 界面：Streamlit，只通过 HTTP 调后端
+ocr_extract.py                    A 的模块适配层（自动把 src/ 加入导入路径）
+tests/ scripts/ docs/             自动化测试、初始化与演示脚本、文档
+```
+
+快速启动（依赖已合并进 requirements.txt，一条命令装完）：
+
+```powershell
+python -m pip install -r requirements.txt
+python scripts/init_db.py                 # 建表 + 三个测试用户
+uvicorn api:app --port 8000               # 终端 1：后端 http://127.0.0.1:8000/docs
+python worker.py                          # 终端 2：识别 Worker（调用 A 的 OCR）
+streamlit run ui.py                       # 终端 3：界面 http://127.0.0.1:8501
+python -m pytest -q                       # 后端、界面与 A 的规则测试
+```
+
+数据默认落在 `data/`（SQLite 与上传图片），已被 `.gitignore` 排除，首次运行自动生成。

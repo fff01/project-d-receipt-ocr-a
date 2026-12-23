@@ -7,3 +7,11 @@ __pycache__/
 *.part
 database/my-receipts.zip
 
+# 后端运行产物（成员 B）
+data/
+uploads/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite3
